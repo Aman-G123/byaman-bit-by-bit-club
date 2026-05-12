@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bit-By-Bit | Official Tech Club VIT Bhopal</title>
+    <!-- CSS File Link -->
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;900&family=Fira+Code:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Animated Background -->
+    <div class="background-animation"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-microchip"></i> BIT-BY-BIT
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#tracks">Tracks</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#teams">Teams</a></li>
+            <!-- Social Icons in Navbar -->
+            <li class="nav-socials">
+                <a href="https://www.linkedin.com/company/bit-by-bit-club/" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://www.instagram.com/bitbybit_vitb/" target="_blank" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            </li>
+        </ul>
+        <!-- Button to trigger Modal -->
+        <button onclick="openModal()" class="btn-primary" style="font-family: inherit; font-size: 1rem;">Join the Community</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <span class="badge">VIT Bhopal's Premier Coding Club</span>
+            <h1 class="gradient-text">Innovation Flourishes<br>Line By Line.</h1>
+            <p>Empowering young aspirants through practical-based learning, interactive workshops, and abundant educational opportunities.</p>
+            <div class="hero-buttons">
+                <a href="#events" class="btn-primary">Explore Events <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+        <!-- 3D Floating Element Illusion -->
+        <div class="hero-graphic">
+            <div class="glass-card floating">
+                <pre><code>
+<span class="keyword">const</span> <span class="variable">club</span> = <span class="string">"Bit-By-Bit"</span>;
+<span class="keyword">const</span> <span class="variable">campus</span> = <span class="string">"VIT Bhopal"</span>;
+<span class="keyword">if</span> (passion == <span class="string">true</span>) {
+   club.join();
+   <span class="function">levelUp</span>();
+}
+                </code></pre>
+            </div>
+        </div>
+    </header>
+
+    <!-- Domains/Tracks Section -->
+    <section id="tracks" class="tracks-section">
+        <h2 class="section-title">Our Core <span class="gradient-text">Domains</span></h2>
+        <div class="card-container">
+            
+            <!-- Card 1 -->
+            <div class="glass-card track-card">
+                <div class="icon-wrapper"><i class="fa-solid fa-code"></i></div>
+                <h3>Competitive Programming</h3>
+                <p>Master Data Structures and Algorithms. We strongly focus on C++ to crack complex logic, build problem-solving skills, and secure top placements.</p>
+                <span class="tech-tag">C++</span> <span class="tech-tag">DSA</span> <span class="tech-tag">Logic</span>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="glass-card track-card">
+                <div class="icon-wrapper"><i class="fa-solid fa-layer-group"></i></div>
+                <h3>Full-Stack Web Dev</h3>
+                <p>Build scalable web applications from scratch. From sleek frontends to robust databases and secure APIs.</p>
+                <span class="tech-tag">React.js</span> <span class="tech-tag">Node.js</span> <span class="tech-tag">MongoDB</span>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="glass-card track-card">
+                <div class="icon-wrapper"><i class="fa-solid fa-brain"></i></div>
+                <h3>AI & Machine Learning</h3>
+                <p>Train models that think. Dive deep into Natural Language Processing, neural networks, and intelligent AI systems.</p>
+                <span class="tech-tag">Python</span> <span class="tech-tag">NLP</span> <span class="tech-tag">TensorFlow</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="tracks-section" style="padding-top: 2rem;">
+        <h2 class="section-title">Flagship <span class="gradient-text">Events</span></h2>
+        <div class="card-container">
+            <div class="glass-card track-card" style="border-left: 4px solid #00f2fe;">
+                <h3><i class="fa-solid fa-bug" style="color: #00f2fe; margin-right: 10px;"></i> BUGBLITZ</h3>
+                <p>Our dynamic coding event designed to immerse participants in code debugging, testing accuracy, and building confidence reflexes.</p>
+            </div>
+            <div class="glass-card track-card" style="border-left: 4px solid #4facfe;">
+                <h3><i class="fa-solid fa-laptop-code" style="color: #4facfe; margin-right: 10px;"></i> Training Camps</h3>
+                <p>Intensive, practical-based learning sessions where industry experts and seniors guide you through real-world tech stacks.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teams Section -->
+    <section id="teams" class="tracks-section" style="padding-top: 2rem;">
+        <h2 class="section-title">Meet Our <span class="gradient-text">Teams</span></h2>
+        <div class="card-container">
+            <!-- Tech Team -->
+            <div class="glass-card track-card" style="border-top: 3px solid #00f2fe;">
+                <div class="icon-wrapper" style="width: 50px; height: 50px; font-size: 1.4rem;"><i class="fa-solid fa-terminal"></i></div>
+                <h3 style="font-size: 1.4rem;">Technical Team</h3>
+                <p>The core developers and logic builders. Responsible for organizing CP contests, hackathons, and handling the technical backbone of the club.</p>
+            </div>
+
+            <!-- Design Team -->
+            <div class="glass-card track-card" style="border-top: 3px solid #4facfe;">
+                <div class="icon-wrapper" style="width: 50px; height: 50px; font-size: 1.4rem;"><i class="fa-solid fa-pen-nib"></i></div>
+                <h3 style="font-size: 1.4rem;">Design & Media</h3>
+                <p>The creative minds crafting stunning UI/UX, eye-catching posters, and engaging video content to keep our social feeds fresh.</p>
+            </div>
+
+            <!-- Management Team -->
+            <div class="glass-card track-card" style="border-top: 3px solid #a855f7;">
+                <div class="icon-wrapper" style="width: 50px; height: 50px; font-size: 1.4rem;"><i class="fa-solid fa-users-gear"></i></div>
+                <h3 style="font-size: 1.4rem;">Management & PR</h3>
+                <p>The backbone of our operations. They handle event logistics, sponsorships, community outreach, and smooth execution of all events.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faqs" class="tracks-section" style="max-width: 800px; margin: auto; padding-bottom: 8rem; background: rgba(0,0,0,0.2);">
+        <h2 class="section-title">Got <span class="gradient-text">Questions?</span></h2>
+        
+        <details class="glass-card faq-item">
+            <summary class="faq-question">I'm a fresher. Can I join the club?</summary>
+            <p class="faq-answer">Absolutely! We welcome beginners. Our training camps will take you from printing "Hello World" to building complex logic in C++.</p>
+        </details>
+
+        <details class="glass-card faq-item">
+            <summary class="faq-question">Do I need to know DSA beforehand?</summary>
+            <p class="faq-answer">Not at all. We host dedicated sessions starting from basic arrays and strings, going all the way up to graphs and dynamic programming.</p>
+        </details>
+        
+        <details class="glass-card faq-item">
+            <summary class="faq-question">How are teams selected?</summary>
+            <p class="faq-answer">We hold interviews and small task-based recruitments. Show us your passion for coding, design, or management, and you're in!</p>
+        </details>
+    </section>
+
+    <!-- Floating Terminal Button (Easter Egg) -->
+    <button onclick="openTerminal()" class="terminal-btn" title="Open Terminal">
+        <i class="fa-solid fa-terminal"></i>
+    </button>
+
+    <!-- Footer -->
+    <footer>
+        <!-- Footer Social Icons -->
+        <div class="footer-socials">
+            <a href="https://www.linkedin.com/company/bit-by-bit-club/" target="_blank" title="Follow us on LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/bitbybit_vitb/" target="_blank" title="Follow us on Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+        
+        <p>© 2026 Bit-By-Bit Coding Club | VIT Bhopal.</p>
+        <p style="font-size: 0.85rem; margin-top: 8px; color: #64748b; font-family: 'Fira Code', monospace;">
+            Frontend Engineered with 💻 by Aman Garg
+        </p>
+    </footer>
+
+    <!-- Join Community Modal (Popup) -->
+    <div id="joinModal" class="modal-overlay">
+        <div class="modal-content glass-card">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <h2>Join <span class="gradient-text">Bit-By-Bit</span></h2>
+            <p>Choose your preferred platform to connect with our community:</p>
+            
+            <div class="modal-buttons">
+                <!-- LinkedIn Button -->
+                <a href="https://www.linkedin.com/company/bit-by-bit-club/" target="_blank" class="btn-social btn-linkedin">
+                    <i class="fa-brands fa-linkedin"></i> Connect on LinkedIn
+                </a>
+                
+                <!-- Instagram Button -->
+                <a href="https://www.instagram.com/bitbybit_vitb/" target="_blank" class="btn-social btn-instagram">
+                    <i class="fa-brands fa-instagram"></i> Follow on Instagram
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Terminal Modal (Easter Egg) -->
+    <div id="terminalModal" class="modal-overlay">
+        <div class="terminal-content">
+            <div class="terminal-header">
+                <span style="color: #ff5f56;">●</span>
+                <span style="color: #ffbd2e;">●</span>
+                <span style="color: #27c93f;">●</span>
+                <span style="margin-left: 10px; color: #94a3b8; font-size: 0.9rem;">user@bit-by-bit: ~</span>
+                <span class="close-terminal" onclick="closeTerminal()">&times;</span>
+            </div>
+            <div class="terminal-body" id="terminalBody">
+                <p style="color: #00f2fe;">Welcome to Bit-By-Bit OS [Version 2.0.26]</p>
+                <p style="color: #94a3b8; margin-bottom: 10px;">Type 'help' to see available commands.</p>
+                <div id="terminalOutput"></div>
+                <div class="terminal-input-line">
+                    <span style="color: #4facfe;">$</span>
+                    <input type="text" id="terminalInput" class="terminal-input" autocomplete="off">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript For Modals & Terminal Logic -->
+    <script>
+        const modal = document.getElementById('joinModal');
+        const terminalModal = document.getElementById('terminalModal');
+        const terminalInput = document.getElementById('terminalInput');
+        const terminalOutput = document.getElementById('terminalOutput');
+
+        function openModal() {
+            modal.classList.add('active');
+        }
+
+        function closeModal() {
+            modal.classList.remove('active');
+        }
+
+        function openTerminal() {
+            terminalModal.classList.add('active');
+            setTimeout(() => terminalInput.focus(), 300);
+        }
+
+        function closeTerminal() {
+            terminalModal.classList.remove('active');
+        }
+
+        // Terminal logic
+        terminalInput.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                let command = this.value.trim().toLowerCase();
+                let response = '';
+
+                if (command === 'help') {
+                    response = 'Available commands:<br> - <span style="color:#00f2fe">about</span>: Learn about us<br> - <span style="color:#00f2fe">join</span>: Open community links<br> - <span style="color:#00f2fe">clear</span>: Clear terminal';
+                } else if (command === 'about') {
+                    response = 'Bit-By-Bit: Fostering innovation, one line of code at a time at VIT Bhopal.';
+                } else if (command === 'join') {
+                    response = 'Executing join protocol...';
+                    closeTerminal();
+                    openModal();
+                } else if (command === 'clear') {
+                    terminalOutput.innerHTML = '';
+                    this.value = '';
+                    return;
+                } else if (command !== '') {
+                    response = `Command not found: ${command}. Type 'help' for available commands.`;
+                }
+
+                if (command !== '') {
+                    terminalOutput.innerHTML += `<div style="margin-bottom:5px;"><span style="color: #4facfe;">$</span> ${command}</div>`;
+                    if (response) {
+                        terminalOutput.innerHTML += `<div style="margin-bottom:15px; color:#a5d6ff;">${response}</div>`;
+                    }
+                }
+                
+                this.value = '';
+                document.getElementById('terminalBody').scrollTop = document.getElementById('terminalBody').scrollHeight;
+            }
+        });
+
+        // Close modal if clicked outside the content area (Handles both modals)
+        window.onclick = function(event) {
+            if (event.target === modal) {
+                closeModal();
+            }
+            if (event.target === terminalModal) {
+                closeTerminal();
+            }
+        }
+    </script>
+</body>
+</html>
